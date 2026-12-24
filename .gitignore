@@ -1,0 +1,15 @@
+# Local development, operating system, and game files
+.vs/
+*.user
+*.suo
+Thumbs.db
+.DS_Store
+*.exe
+*.dll
+*.asi
+*.forge
+*.resource
+*.log
+
+# Release archives are published separately.
+/releases/
