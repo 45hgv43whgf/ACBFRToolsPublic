@@ -4,7 +4,7 @@ ACBFRTools is a 64-bit Windows mod for *Assassin's Creed Black Flag Resynced*. P
 
 ## Download
 
-Release downloads can be added to the repository's GitHub Releases page after publication. The current documented version is **v1.20**. This repository contains project information and release notes; it does not contain release archives or source code.
+Release downloads will be added later but can also be quiered via Nexus or FearLess. This repository contains project information and release notes; it does not contain source code.
 
 ## What it does
 
